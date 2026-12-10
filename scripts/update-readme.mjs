@@ -19,7 +19,7 @@ const utcStamp = (date) => date.toISOString().replace("T", " ").slice(0, 16) + "
 export function buildReadme(jobs, now = new Date()) {
   const rows = jobs.map((job) => {
     const link = safeUrl(job.originalUrl) ?? safeUrl(job.applicationUrl);
-    return `| ${cell(job.title)} | ${cell(job.company?.name)} | ${cell(job.location)} | ${utcStamp(new Date(job.freshness.publishedAt))} | ${link ? `[Posting](${link})` : "—"} |`;
+    return `| ${cell(job.title)} | ${cell(job.company?.name)} ([Full feed](${SITE})) | ${cell(job.location)} | ${utcStamp(new Date(job.freshness.publishedAt))} | ${link ? `[Posting](${link})` : "—"} |`;
   });
   const table = rows.length
     ? ["| Title | Company | Location | Posted | Employer posting |", "|---|---|---|---|---|", ...rows].join("\n")
@@ -27,13 +27,15 @@ export function buildReadme(jobs, now = new Date()) {
   return [
     "# Remote tech jobs posted in the last 24 hours",
     "",
+    `[past24hjobs.com](${SITE})`,
+    "",
     "Remote IT jobs posted in the last 24 hours, each linking to the employer's own posting. Updated every morning.",
     "",
     `Updated: ${now.toISOString().slice(0, 10)} (UTC)`,
     "",
     table,
     "",
-    `Full feed and daily email: ${SITE}`,
+    `[past24hjobs.com](${SITE}): full feed and daily email`,
     "",
   ].join("\n");
 }
