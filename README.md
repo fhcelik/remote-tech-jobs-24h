@@ -4,42 +4,31 @@
 
 Remote IT jobs posted in the last 24 hours, each linking to the employer's own posting. Updated every morning.
 
-Updated: 2026-12-29 (UTC)
+Updated: 2026-12-30 (UTC)
 
 | Title | Company | Location | Posted | Employer posting |
 |---|---|---|---|---|
-| DevOps Engingeering Lead | Ad Hoc ([Full feed](https://past24hjobs.com)) | Remote | 2026-12-29 18:38 UTC | [Posting](https://jobs.ashbyhq.com/ad-hoc/34b6b674-5c4c-4c41-823e-1e8422969102) |
-| Principal Software Engineer | Voxel51 ([Full feed](https://past24hjobs.com)) | Remote | 2026-12-29 17:42 UTC | [Posting](https://voxel51.com/jd/?4767428005&gh_jid=4767428005) |
-| Senior Software Developer, Family Products | Wealthsimple Technologies ([Full feed](https://past24hjobs.com)) | Remote (Canada); Remote (US) | 2026-12-29 16:58 UTC | [Posting](https://jobs.ashbyhq.com/wealthsimple/8e3b93ba-4e96-47eb-8f88-d53bd1b1b225) |
-| Senior Software Engineer, AI Engineering | Kin Insurance ([Full feed](https://past24hjobs.com)) | Remote | 2026-12-29 16:15 UTC | [Posting](https://jobs.ashbyhq.com/kin/970a5325-5757-4bf8-ae1f-d615a82e679f) |
-| Transformation Architect - Northern Europe | Zscaler ([Full feed](https://past24hjobs.com)) | Remote - Sweden | 2026-12-29 15:24 UTC | [Posting](https://job-boards.greenhouse.io/zscaler/jobs/5323888007) |
-| Data Engineer | Valtech ([Full feed](https://past24hjobs.com)) | Colombia - Remote | 2026-12-29 15:17 UTC | [Posting](https://job-boards.eu.greenhouse.io/valtech/jobs/5090130101) |
-| Data Engineer | Valtech ([Full feed](https://past24hjobs.com)) | Mexico - Remote | 2026-12-29 15:16 UTC | [Posting](https://job-boards.eu.greenhouse.io/valtech/jobs/5090116101) |
-| Staff DevOps Eng | Ad Hoc ([Full feed](https://past24hjobs.com)) | Remote | 2026-12-29 14:58 UTC | [Posting](https://jobs.ashbyhq.com/ad-hoc/be90b333-c7ba-4570-b45a-c96e0c84d35d) |
-| (1652) Senior DevOps Engineer | Nortal ([Full feed](https://past24hjobs.com)) | Latin America - Remote | 2026-12-29 14:48 UTC | [Posting](https://job-boards.greenhouse.io/nortal/jobs/5339659007) |
-| Product Engineer (Backend first) | Universe ([Full feed](https://past24hjobs.com)) | Remote | 2026-12-29 14:46 UTC | [Posting](https://jobs.ashbyhq.com/universe/1315c0e8-bafe-4f4e-8eb6-8aeec21532c5) |
-| (1651) Senior QA Engineer | Nortal ([Full feed](https://past24hjobs.com)) | Latin America - Remote | 2026-12-29 14:32 UTC | [Posting](https://job-boards.greenhouse.io/nortal/jobs/5338693007) |
-| Software Engineer, GTM AI Systems | Eon ([Full feed](https://past24hjobs.com)) | NYC or remote | 2026-12-29 13:31 UTC | [Posting](https://job-boards.eu.greenhouse.io/eonio/jobs/5054474101) |
-| Senior Java/Kotlin Engineer (e-commerce) | B3 Consulting Poland ([Full feed](https://past24hjobs.com)) | — | 2026-12-29 11:45 UTC | [Posting](https://b3consultingpoland.teamtailor.com/jobs/8951342-senior-java-kotlin-engineer-e-commerce) |
-| Staff Software Engineer, Platform (Scala) | Sprout Social ([Full feed](https://past24hjobs.com)) | Remote Poland | 2026-12-29 11:31 UTC | [Posting](https://sproutsocial.com/careers/open-positions/8456379/?gh_jid=8456379) |
-| Senior Software Engineer, Web | Sprout Social ([Full feed](https://past24hjobs.com)) | Remote Poland | 2026-12-29 10:55 UTC | [Posting](https://sproutsocial.com/careers/open-positions/8511670/?gh_jid=8511670) |
-| Senior Security Analyst | Tem ([Full feed](https://past24hjobs.com)) | United Kingdom | 2026-12-29 10:15 UTC | [Posting](https://jobs.ashbyhq.com/tem/4c643625-7ec6-4c22-ac37-c0a8ab27a854) |
-| Deputy Platform Architect | Tem ([Full feed](https://past24hjobs.com)) | United Kingdom | 2026-12-29 10:12 UTC | [Posting](https://jobs.ashbyhq.com/tem/be80be71-a06b-494a-ab1d-1e74600d2f75) |
-| Senior Solutions Engineer | JFrog ([Full feed](https://past24hjobs.com)) | PARIS | 2026-12-29 09:41 UTC | [Posting](https://join.jfrog.com/job/?job=8516927&gh_jid=8516927) |
-| Senior Backend Engineer | Ruby Labs ([Full feed](https://past24hjobs.com)) | European Union; Moldova; Latvia; Albania; North Macedonia; Slovakia; Malta; Croatia; Czech Republic; Slovenia; Romania; Spain; Bulgaria; Kazakhstan; Poland; Hungary; Montenegro; Estonia; Ukraine; Cyprus; Lithuania; Greece; Serbia; Bosnia; Georgia | 2026-12-29 09:09 UTC | [Posting](https://jobs.ashbyhq.com/ruby-labs/db6b25c2-5013-46cb-8d95-1adf3fee09c1) |
-| Lead Frontend Engineer | Patrianna ([Full feed](https://past24hjobs.com)) | Poland; Georgia; Bulgaria; Ukraine | 2026-12-29 09:09 UTC | [Posting](https://jobs.ashbyhq.com/patrianna/2c8c98c1-e639-4bac-afd6-045d4c15d2b1) |
-| Full-Stack Engineer (backend-focused) | Boosters Team ⛹🏼 ([Full feed](https://past24hjobs.com)) | Kyiv; Remote; Lviv | 2026-12-29 07:43 UTC | [Posting](https://jobs.ashbyhq.com/boosters/6d314106-7bc0-45cd-aad3-f60bf9cb4353) |
-| Senior Solutions Engineer, Strategic Accounts | Alloy ([Full feed](https://past24hjobs.com)) | Remote, United States | 2026-12-28 23:53 UTC | [Posting](https://www.alloy.com/about/jobs/detail?gh_jid=9001221002&gh_jid=9001221002) |
-| Principal Engineer, AI Agents, Harnesses and Applied AI | Rush Street Interactive ([Full feed](https://past24hjobs.com)) | USA - Remote | 2026-12-28 22:36 UTC | [Posting](https://job-boards.greenhouse.io/rushstreetinteractive/jobs/6304189004) |
-| Member of Technical Staff, Applied Research | GC AI ([Full feed](https://past24hjobs.com)) | Remote - United States; Remote - Canada | 2026-12-28 22:13 UTC | [Posting](https://jobs.ashbyhq.com/gc-ai/82203ed9-9928-48f3-bac7-b61e682e8768) |
-| Advisor Solutions Architect | Savvy ([Full feed](https://past24hjobs.com)) | Remote - US | 2026-12-28 21:42 UTC | [Posting](https://jobs.ashbyhq.com/savvy/128e9bdc-0909-486b-bd35-0ea9d3e24429) |
-| Principal Security Architect | Engine ([Full feed](https://past24hjobs.com)) | Remote - US | 2026-12-28 21:28 UTC | [Posting](https://job-boards.greenhouse.io/engine/jobs/8238135003) |
-| Sr. Software Engineer - Console Core API | ClickHouse ([Full feed](https://past24hjobs.com)) | United States; Portugal; France; United Kingdom; Spain; Germany; Italy; Sweden; Ireland | 2026-12-28 21:20 UTC | [Posting](https://jobs.ashbyhq.com/clickhouse/c324f19f-67d6-43ca-97ba-4a76a98a809a) |
-| Staff Corporate Security Engineer | Brightwheel ([Full feed](https://past24hjobs.com)) | United States | 2026-12-28 21:13 UTC | [Posting](https://jobs.ashbyhq.com/brightwheel/248c591c-7392-4729-892f-6e6f4dffd741) |
-| Senior Technical Program Manager, Cybersecurity | Marqeta ([Full feed](https://past24hjobs.com)) | Remote - Canada | 2026-12-28 20:56 UTC | [Posting](https://jobs.ashbyhq.com/marqeta-inc/a86ef6bd-6e68-41da-897f-0d0e673c0c23) |
-| Forward Deployed Engineer | Vantaca ([Full feed](https://past24hjobs.com)) | Palo Alto, United States; United States - Remote | 2026-12-28 20:45 UTC | [Posting](https://jobs.gem.com/vantaca/am9icG9zdDpTeLBkZsp9SBko-G96eVcf) |
-| Senior Customer AI Engineer - Token Factory | Nebius ([Full feed](https://past24hjobs.com)) | Remote - United States | 2026-12-28 20:26 UTC | [Posting](https://careers.nebius.com/?gh_jid=5082350101) |
-| Senior Research Engineer | System ([Full feed](https://past24hjobs.com)) | New York City, Remote | 2026-12-28 20:05 UTC | [Posting](https://job-boards.greenhouse.io/system/jobs/6307231004) |
-| Senior Production Support Engineer | Revecore ([Full feed](https://past24hjobs.com)) | US-Remote | 2026-12-28 19:54 UTC | [Posting](https://jobs.ashbyhq.com/Revecore/b9f9bf6c-7637-43fa-a64a-bb19b440babd) |
+| Fullstack Software Engineer | Cardata ([Full feed](https://past24hjobs.com)) | Canada - Remote | 2026-12-30 21:14 UTC | [Posting](https://job-boards.greenhouse.io/cardata/jobs/4572985009) |
+| Solutions Engineer | Capchase ([Full feed](https://past24hjobs.com)) | United States | 2026-12-30 21:04 UTC | [Posting](https://jobs.ashbyhq.com/capchase/6426bb9f-05a2-470c-8864-535471846f67) |
+| Data Engineer | Lean TECHniques ([Full feed](https://past24hjobs.com)) | Remote | 2026-12-30 21:02 UTC | [Posting](https://jobs.ashbyhq.com/leantechniques/44977c7b-5296-459f-bdb4-eaf01ce0fd31) |
+| Backend Engineer, Trust and Safety | Resend ([Full feed](https://past24hjobs.com)) | Europe | 2026-12-30 20:23 UTC | [Posting](https://jobs.ashbyhq.com/resend/7d39bce5-f081-43e9-b89b-198b91e4f02a) |
+| Backend Engineer, Trust and Safety | Resend ([Full feed](https://past24hjobs.com)) | Americas | 2026-12-30 20:22 UTC | [Posting](https://jobs.ashbyhq.com/resend/7da26fc5-1958-43f2-97dd-7df9a8256119) |
+| Senior Site Reliability Engineer | motion ([Full feed](https://past24hjobs.com)) | United States - Remote; Canada - Remote | 2026-12-30 20:00 UTC | [Posting](https://jobs.gem.com/motion/am9icG9zdDqFXacdNzY9exkIMvrwmCjo) |
+| Engineering Manager, Mobile and Perps | Topstep ([Full feed](https://past24hjobs.com)) | United States | 2026-12-30 18:47 UTC | [Posting](https://job-boards.greenhouse.io/topsteptrader/jobs/8246886003) |
+| Sr Solutions Architect | BeyondTrust ([Full feed](https://past24hjobs.com)) | Remote United States | 2026-12-30 18:23 UTC | [Posting](https://job-boards.greenhouse.io/beyondtrust/jobs/8509745) |
+| Systems Engineer II (Mexico) | DYOPATH ([Full feed](https://past24hjobs.com)) | Remote | 2026-12-30 17:53 UTC | [Posting](https://job-boards.greenhouse.io/dyopath/jobs/4739243006) |
+| SR. AI Engineer | Beyondsoft ([Full feed](https://past24hjobs.com)) | Ha Noi City, Vietnam | 2026-12-30 17:28 UTC | [Posting](https://jobs.ashbyhq.com/beyondsoft/ea1367af-4aa7-4dba-9a94-01fe53ae585c) |
+| Senior Security Engineer | HighlightTA ([Full feed](https://past24hjobs.com)) | United States | 2026-12-30 17:03 UTC | [Posting](https://jobs.ashbyhq.com/HighlightTA/0fa4b9e3-dd72-4c6f-b686-07a486636aca) |
+| Senior QA Engineer | Brick ([Full feed](https://past24hjobs.com)) | Remote | 2026-12-30 16:46 UTC | [Posting](https://getbrick.com/pages/careers-at-brick?gh_jid=4572498009) |
+| Structured Cabling Design Engineer | Nebius ([Full feed](https://past24hjobs.com)) | United States | 2026-12-30 16:12 UTC | [Posting](https://careers.nebius.com/?gh_jid=5083154101) |
+| Growth Engineer | Socure ([Full feed](https://past24hjobs.com)) | Remote - USA | 2026-12-30 15:35 UTC | [Posting](https://jobs.ashbyhq.com/socure/557d66a4-28db-4e9b-bad0-f70caae7c926) |
+| DevOps / SRE | Valtech ([Full feed](https://past24hjobs.com)) | Argentina - Remote | 2026-12-30 15:22 UTC | [Posting](https://job-boards.eu.greenhouse.io/valtech/jobs/5090615101) |
+| Senior Solutions Engineer - EMEA | Obsidian Security ([Full feed](https://past24hjobs.com)) | US Remote (East) | 2026-12-30 13:44 UTC | [Posting](https://job-boards.greenhouse.io/obsidiansecurity/jobs/5518391008) |
+| Data Engineer SSIS +PBI | Logicalis Spain ([Full feed](https://past24hjobs.com)) | Madrid, Spain | 2026-12-30 09:13 UTC | [Posting](https://careers.es.logicalis.com/jobs/8954307-data-engineer-ssis-pbi) |
+| Senior Cloud Security Engineer | Deepwatch India ([Full feed](https://past24hjobs.com)) | Bengaluru-KA, Remote | 2026-12-30 08:00 UTC | [Posting](https://www.deepwatch.com/current-job-openings-india/?gh_jid=4767194005) |
+| Cloud Security Engineer | purespectrum ([Full feed](https://past24hjobs.com)) | Brazil - Remote | 2026-12-30 05:38 UTC | [Posting](https://jobs.gem.com/purespectrum/am9icG9zdDrKGkMj0gjMn9L2xpb-cM_J) |
+| IT Support Analyst | Excella ([Full feed](https://past24hjobs.com)) | Arlington, Virginia, United States, Remote | 2026-12-30 04:42 UTC | [Posting](https://www.excella.com/careers/apply/?gh_jid=4767529005) |
+| Staff Software Engineer, Application Security | Juniper Square ([Full feed](https://past24hjobs.com)) | Americas (USA or Canada) | 2026-12-30 02:00 UTC | [Posting](https://jobs.ashbyhq.com/junipersquare/2da6c5b8-2887-4bf9-beb1-7c4962af9083) |
+| Autonomy Software Engineering Intern | Glydways ([Full feed](https://past24hjobs.com)) | Remote | 2026-12-29 23:32 UTC | [Posting](https://job-boards.greenhouse.io/glydways/jobs/5340331007) |
 
 [past24hjobs.com](https://past24hjobs.com): full feed and daily email
